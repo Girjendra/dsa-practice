@@ -22,6 +22,7 @@ Constraints:
 1 <= a * b * c <= 10^18
 It is guaranteed that the result will be in range [1, 2 * 10^9].
 */
+// First two solutions are solved by my own, last one is taken from leetcode discuss section and did not understand it completely, will try to understand it later;
 #include<iostream>
 #include<algorithm>
 using namespace std;
