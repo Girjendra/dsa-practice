@@ -24,6 +24,7 @@ Constraints:
 // Understood the solution.
 #include<iostream>
 #include <vector>
+#include <algorithm>
 using namespace std;
 
 
@@ -37,21 +38,33 @@ class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
         int n = nums.size();
-        int ans = 1, pre = 0;
-        int l = 0;
-        while (l < n) {
-            int r = l;
-            while (r + 1 < n && nums[r] <= nums[r + 1])
-                ++r;
-            
-            int len = r - l + 1;
-            ans = max(ans, min(n, len + 1));
-            if (l > 0 && (pre == 1 || len == 1 || nums[l - 2] <= nums[l] || nums[l - 1] <= nums[l + 1]))
-                ans = max(ans, pre + len);
-            pre = len;
-            l = r + 1;
+        vector<int> left(n, 1), right(n, 1);
+
+        // Longest non-decreasing subarray ending at i.
+        for(int i = 1; i < n; i++)
+            if(nums[i] >= nums[i - 1])
+                left[i] = left[i - 1] + 1;
+
+        // Longest non-decreasing subarray starting at i.
+        for(int i = n - 2; i >= 0; i--)
+            if(nums[i] <= nums[i + 1])
+                right[i] = right[i + 1] + 1;
+
+
+        int ans = *max_element(left.begin(), left.end());
+
+        // Try replacing each element.
+        for(int i = 0; i < n; i++) {
+            if(i > 0)
+                ans = max(ans, left[i - 1] + 1);
+
+            if(i + 1 < n)
+                ans = max(ans, right[i + 1] + 1);
+
+            if(i > 0 && i + 1 < n && nums[i - 1] <= nums[i + 1])
+                ans = max(ans, left[i - 1] + 1 + right[i + 1]);
         }
 
-        return ans;
+        return min(ans, n);
     }
 };
