@@ -24,7 +24,7 @@ The repository is organized into topic-based folders so that problems and soluti
 | Linked Lists | [Linked_list](./Linked_list/) |
 | Mathematics | [Maths](./Maths/) |
 | Queues | [Queue](./Queue/) |
-| Recursion | [Recurusion](./Recurusion/) |
+| Recursion | [Recursion](./Recursion/) |
 | Segment Trees | [Segment Tree](./Segment%20Tree/) |
 | Sliding Window | [Sliding Window](./Sliding%20Window/) |
 | Sorting Algorithms | [Sorting_Algos](./Sorting_Algos/) |
@@ -36,7 +36,7 @@ The repository is organized into topic-based folders so that problems and soluti
 | C++ STL Containers | [STL_Containers](./STL_Containers/) |
 | GeeksforGeeks 160 | [GFG 160 codes](./GFG%20160%20codes/) |
 | Programming Basics | [Programming Basics](./Programming%20Basics/) |
-| Patterns | [Petterns](./Petterns/) |
+| Patterns | [Patterns](./Patterns/) |
 | Algorithm notes | [AA_Notes](./AA_Notes/) |
 
 ## Languages
