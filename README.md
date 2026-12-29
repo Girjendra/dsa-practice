@@ -44,6 +44,10 @@ The repository is organized into topic-based folders so that problems and soluti
 - **C++** — primary language used for the practice solutions.
 - **Python and C** — also present in a small number of files.
 
+## Note
+
+Some earlier practice questions in this repository do not include the original problem statement. In those cases, only the corresponding solution is available.
+
 ## Notes and references
 
 The [AA_Notes](./AA_Notes/) folder contains PDF reference material:
